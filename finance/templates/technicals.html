@@ -1,0 +1,36 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    quoted
+{% endblock %}
+
+{% block main %}
+<body>
+    <h1>Filtered Stock Results</h1>
+    
+    {% if stocks %}
+        <table class="table table-dark" style="font-size: 16px; width: 90%; margin: auto;">
+            <thead>
+                <tr>
+                    <th scope="col" style="padding: 10px;">Symbol</th>
+                    <th scope="col" style="padding: 10px;">P/E Ratio</th>
+                    <th scope="col" style="padding: 10px;">EPS</th>
+                    <th scope="col" style="padding: 10px;">Market Cap</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for stock in stocks %}
+                <tr>
+                    <td style="padding: 10px;">{{ stock['Symbol'] }}</td>
+                    <td style="padding: 10px;">{{ stock['P/E Ratio'] }}</td>
+                    <td style="padding: 10px;">{{ stock['EPS'] }}</td>
+                    <td style="padding: 10px;">{{ stock['Market Cap'] }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>No stocks match the criteria.</p>
+    {% endif %}
+    </body>
+{% endblock %}

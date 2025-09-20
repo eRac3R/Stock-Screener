@@ -1,0 +1,7 @@
+cs50
+Flask
+Flask-Session
+requests
+
+
+export API_KEY=CHikALRbyR9lpJM9O8g6x2_R2l4OKhiD

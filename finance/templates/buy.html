@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    buy
+{% endblock %}
+
+{% block main %}
+        <h1>Buy Stock</h1>
+        <form action="/buy" method="POST">
+            <input autocomplete="off" autofocus class="mb-3 form-control mx-auto w-auto" name="symbol" id="symbol" placeholder="Symbol" type="text">
+            <input autocomplete="off" autofocus class="mb-3 form-control mx-auto w-auto" name="shares" id="shares" placeholder="Shares">
+            <button class="btn btn-primary mb-3" type="submit">Buy</button>
+        </form>
+
+        <form action="/add">
+            <input type="hidden" name="add" id="add" value="1000">
+             <p>TOP UP BALANCE  </p><button class="btn btn-primary mb-3" type="submit">REFILL 1000$</button>
+        </form>
+{% endblock %}
